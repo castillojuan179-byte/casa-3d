@@ -1,6 +1,6 @@
 // Guarda la app en el equipo para usarla sin internet y detectar versiones nuevas.
 // Los proyectos NO pasan por acá: viven en el almacenamiento del navegador.
-const PRE = 'casa3d-', CACHE = PRE + '4dd564f7';
+const PRE = 'casa3d-', CACHE = PRE + '49a66bb5';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' }))))));
 self.addEventListener('message', e => { if (e.data === 'activar') self.skipWaiting(); });
